@@ -4,7 +4,7 @@
 
 ![Maintained](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)
-![Entries](https://img.shields.io/badge/entries-72-informational.svg)
+![Entries](https://img.shields.io/badge/entries-73-informational.svg)
 
 > A researched directory of the **developer side** of prediction markets: APIs, SDKs, MCP servers, historical order book data, and the agent tooling built on top of them.
 > Covering Polymarket, Kalshi, Manifold, Limitless, Smarkets and the wider forecasting ecosystem.
@@ -79,9 +79,9 @@ One integration, many venues.
   - **Pricing:** not publicly listed on the example page; see Bitquery's own plans.
   - **Phase:** live · **Reviewed:** Sep 2026
 
-- **[pdata](https://pdata.world/agents)**: Read-only REST API, hosted MCP server, nightly bulk files and Postgres endpoint with prices, 24h volume and results for 8 venues (Polymarket, Kalshi, Manifold, Myriad, Limitless, Predict, Opinion, Gemini) in one schema.
-  No key or account, CC BY 4.0. Price history since May 2026; volume stays in each venue's own unit (Polymarket shares, Kalshi contracts, Manifold play money).
-  - **Best for:** reading the same fields from eight venues without writing a client per venue.
+- **[pdata](https://pdata.world/agents)**: Read-only REST API, hosted MCP server, nightly bulk files and Postgres endpoint with prices, 24h volume and results for 12 venues (Polymarket, Kalshi, Manifold, Myriad, Limitless, Predict, Opinion, Gemini, Hyperliquid, MNX, Seer, XO Market) in one schema.
+  No key or account, CC BY 4.0. Price and 24h volume history by market for 24h, 7d, 30d or all time.
+  - **Best for:** reading the same fields from 12 venues without writing a client per venue.
   - **Pricing:** free, no key or signup; fair use 50 requests a second per IP.
   - **Phase:** live · **Reviewed:** Nov 2026
 
