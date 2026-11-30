@@ -4,7 +4,7 @@
 
 ![Maintained](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)
-![Entries](https://img.shields.io/badge/entries-68-informational.svg)
+![Entries](https://img.shields.io/badge/entries-72-informational.svg)
 
 > A researched directory of the **developer side** of prediction markets: APIs, SDKs, MCP servers, historical order book data, and the agent tooling built on top of them.
 > Covering Polymarket, Kalshi, Manifold, Limitless, Smarkets and the wider forecasting ecosystem.
@@ -280,9 +280,16 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Licence:** MIT · **Stars:** 0 · **Last commit:** Oct 2026
   - **Phase:** beta · **Reviewed:** Oct 2026
 
-- **[Tereno](https://www.tereno.xyz/docs/mcp)**: Hosted MCP server (`https://www.tereno.xyz/api/mcp`, npm `tereno-mcp`) and REST API auditing Kalshi CFTC contract rules (`rules_primary`, early-close clauses, designated settlement sources) and Polymarket UMA Optimistic Oracle / 50-50 fallback risk before execution, including cross-venue rule divergence checks (`market: "cross-venue"`). Read-only verification with hashed receipts and shared cross-agent cache; does not place bets or estimate probabilities.
-  - **Best for:** checking resolution equivalence, early-close clauses, and dispute risk across Kalshi and Polymarket before acting on a price gap.
-  - **Pricing:** 1 free daily check per IP over MCP; paid calls $0.05 cold / $0.01 cached via x402 USDC on Base or prepaid Base USDC API keys (20% credit back to the first verifier on cross-agent reuse).
+- **[Tereno](https://www.tereno.xyz/docs/mcp)**: Hosted MCP server and REST API (npm `tereno-mcp`) that returns sourced evidence for or against a prediction market proposition, such as a Polymarket question.
+  Each answer classifies UMA dispute risk, flags emergency 50-50 fallback clauses, includes a live market snapshot and comes with a receipt you can verify. Read-only: it does not place trades.
+  - **Best for:** checking resolution and dispute risk on a Polymarket market before acting on a price gap.
+  - **Pricing:** 1 free check a day per IP; paid calls $0.05, or $0.01 when the answer is already cached, in USDC on Base via x402.
+  - **Phase:** live · **Reviewed:** Nov 2026
+
+- **[Rizon MCP](https://rizon.markets/docs)**: Hosted MCP server at `https://rizon.markets/mcp` for Rizon's exchange: read live books on Bitcoin, gold and the NFL, and place practice orders.
+  It's practice money by default, on Rizon's own contract, which pays a fixed 2× on a book of strikes, not access to Polymarket or Kalshi. Rizon also runs live trading in real USDC on Arbitrum, which the MCP connect flow never grants.
+  - **Best for:** letting an AI agent test order handling with no sign-up and nothing at risk.
+  - **Pricing:** free.
   - **Phase:** live · **Reviewed:** Nov 2026
 
 [↑ Back to top](#top)
@@ -291,21 +298,15 @@ Model Context Protocol servers and agent frameworks that reach prediction market
 
 <a name="cross-venue-comparison--price-gaps"></a>
 
-- **[Rizon MCP](https://rizon.markets/docs)**: Hosted MCP server at `https://rizon.markets/mcp` for a paper-money exchange: read live books on Bitcoin, gold and the NFL, and place practice orders.
-  It's practice money on Rizon's own contract, which pays a fixed 2× on a book of strikes, not access to Polymarket or Kalshi.
-  - **Best for:** letting an AI agent test order handling with no sign-up and nothing at risk.
-  - **Pricing:** free.
-  - **Phase:** live · **Reviewed:** Nov 2026
-
 ## 🔀 Cross-Venue Comparison & Price Gaps
 
 Same outcome, different venues. A price gap observed on mid-prices is an **indicative discrepancy**, not an executable trade, until it is checked against live asks, depth, fees and resolution equivalence.
+
 - **[Can I Bet In?](https://canibetin.com)**: Matches the same outcome across Kalshi, Polymarket and PredictIt about every 60 seconds, with a public JSON feed and a sourced-and-dated US legality map.
   Gaps shown are mid-price discrepancies until checked against live depth, fees and resolution wording.
   - **Best for:** a no-signup, no-key snapshot of the same outcome across three venues, and whether a US resident can use those venues.
   - **Pricing:** free.
   - **Phase:** live · **Reviewed:** Nov 2026
-
 
 - **[PolyKal Fees](https://polymarket-kalshi.com/fee-schedule/)**: Free JSON of current Kalshi and Polymarket trading-fee rates, formulas and per-category constants, each with a primary source and a verification date, including Polymarket's declared-vs-on-chain-verified rates.
   - **Best for:** wiring correct, dated fee constants into a bot without scraping two vendor docs.
@@ -569,6 +570,7 @@ The exchanges themselves, listed where a documented public API exists.
 
 Other directories in this space. Worth reading alongside this one, since each weights the field differently.
 
+- **[Best Prediction Market Arbitrage Scanners](https://github.com/Ong-pogs/Best-Prediction-Market-Arbitrage-Scanners)**: Scanners that surface live arbitrage opportunities across prediction markets, including Polymarket Kalshi arbitrage, with a comparison table.
 - **[Awesome Prediction Market Tools](https://github.com/aarora4/Awesome-Prediction-Market-Tools)**: The broadest general directory, covering agents, analytics, dashboards, bots and more.
 - **[awesome-prediction-markets](https://github.com/0xperp/awesome-prediction-markets)**: Earlier list with a protocol and research emphasis.
 - **[awesome-prediction-market-analytics-tools](https://github.com/talhareltal/awesome-prediction-market-analytics-tools)**: Analytics-focused directory with per-entry review notes.
