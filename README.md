@@ -403,6 +403,12 @@ Same outcome, different venues. A price gap observed on mid-prices is an **indic
   - **Pricing:** leaderboard sample without a key, 20,000 rows a day with a free account's key; fill feed $0.01 per wallet per hour; plans $4.99 / $14.99 / $39.99 a month.
   - **Phase:** live · **Reviewed:** Oct 2026
 
+- **[NullClear](https://nullclear.com)**: Non-custodial Polymarket whale copy-tax auditor, 2026 category fee calculator, and EIP-712 pre-trade slippage/fee guardrail terminal.
+  Exposes a public Polymarket Copy-Tax & Whale Auditor API ([`https://nullclear.com/api/poly/config`](https://nullclear.com/api/poly/config)) for fee configuration and pre-trade policy checks.
+  - **Best for:** auditing Polymarket whale copyability and enforcing pre-trade fee and slippage guardrails.
+  - **Pricing:** free.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
