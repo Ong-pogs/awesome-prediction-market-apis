@@ -298,6 +298,12 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Pricing:** free.
   - **Phase:** live · **Reviewed:** Nov 2026
 
+- **[Langbot](https://langbot.ai/)**: Hosted MCP server (`https://mcp.langbot.ai/mcp`) and Claude Code plugin with price history for every Kalshi and Polymarket market, plus a simulator that replays recorded Kalshi order books with Kalshi's fees and 250 ms / 2 s / 5 s delays.
+  Paper and live bots run on the user's own Kalshi account under limits the user sets; Langbot never holds funds. Closed source; OAuth sign-in.
+  - **Best for:** letting Claude, Cursor or Codex test a Kalshi strategy on recorded books before paper or live trading.
+  - **Pricing:** free tier; Pro $29/mo; no per-trade fees.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
