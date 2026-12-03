@@ -352,17 +352,17 @@ Same outcome, different venues. A price gap observed on mid-prices is an **indic
   - **Pricing:** not publicly listed.
   - **Phase:** live · **Reviewed:** Sep 2026
 
-[↑ Back to top](#top)
-
----
-
-<a name="analytics-terminals--dashboards"></a>
-
 - **[Dissonance.fi](https://dissonance.fi/)**: Matches the same event across Kalshi, Polymarket, Limitless, ProphetX and Novig and publishes modeled pair and bundle signals checked against taker fees and order-book depth, over REST and WebSocket.
   Public OpenAPI docs at [dissonance.fi/docs](https://dissonance.fi/docs); a free real-time Telegram feed carries a subset of alerts.
   - **Best for:** consuming cross-venue gap signals in a bot without building the market-matching layer yourself.
   - **Pricing:** Pro $19 / 30 days or a weekly plan, crypto prepaid, API included ([pricing](https://dissonance.fi/pricing)).
   - **Phase:** live · **Reviewed:** Dec 2026
+
+[↑ Back to top](#top)
+
+---
+
+<a name="analytics-terminals--dashboards"></a>
 
 ## 📊 Analytics, Terminals & Dashboards
 
