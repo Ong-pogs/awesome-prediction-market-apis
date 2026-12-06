@@ -298,6 +298,12 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Pricing:** free.
   - **Phase:** live · **Reviewed:** Nov 2026
 
+- **[PredictAsiaX MCP](https://predictasiax.com/learn/pax-mcp-integration)**: Hosted MCP server at `https://mcp.predictasiax.com/mcp` (Streamable HTTP; SSE at `/sse`) for PredictAsiaX: search markets, read order books and price history, read balances and positions, and place or cancel orders.
+  Tools that read public market data and the docs need no credential; account and order tools take a Bearer API key. Listed in the official MCP Registry as `com.predictasiax/mcp`.
+  - **Best for:** giving Claude, Cursor or another MCP client a USDT-settled venue to read and trade from one endpoint.
+  - **Pricing:** free; trading fees apply (see the venue entry below).
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
@@ -548,6 +554,12 @@ The exchanges themselves, listed where a documented public API exists.
   - **Best for:** bots and market makers that want a CLOB venue on Solana.
   - **Pricing:** free API access; taker fee 7% × p × (1 − p) per share, makers get 20% of it back.
   - **Phase:** beta · **Reviewed:** Oct 2026
+
+- **[PredictAsiaX](https://docs.predictasiax.com)**: USDT-settled prediction market with documented REST and WebSocket APIs, published OpenAPI and AsyncAPI specs, and official Python ([`pax-api`](https://pypi.org/project/pax-api/)) and TypeScript ([`@predictasiax/api`](https://www.npmjs.com/package/@predictasiax/api)) clients, both MIT.
+  Public market data needs no key. `POST /v1/sandbox-keys` mints an anonymous 30-day sandbox key with $10 per-order and $100 daily caps; requests authenticate with a Bearer key or an HMAC signature.
+  - **Best for:** bots and agents that want a self-serve key on an Asia-focused venue.
+  - **Pricing:** free API access; [taker fee](https://docs.predictasiax.com/fee-architecture) 0.08% to 0.20% of notional, highest near 50/50, with makers rebated 5% to 20% of it.
+  - **Phase:** live · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
 
