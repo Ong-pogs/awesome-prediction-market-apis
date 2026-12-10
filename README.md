@@ -84,6 +84,11 @@ One integration, many venues.
   - **Best for:** reading the same fields from 12 venues without writing a client per venue.
   - **Pricing:** free, no key or signup; fair use 50 requests a second per IP.
   - **Phase:** live · **Reviewed:** Nov 2026
+- **[Slay Predict API](https://www.slay.money/api)**: REST API, OpenAPI spec and remote MCP server that search, quote and trade Polymarket and Hyperliquid HIP-4 markets with one API key.
+  New accounts get $1,000 of practice money on the live order books; per-order and daily limits are enforced on Slay's server and the trade API cannot withdraw funds.
+  - **Best for:** agents and scripts that need to read and trade both venues through one key.
+  - **Pricing:** free to use; 0.15% per trade, buying on Hyperliquid has no fee, Polymarket adds its own fee on most markets.
+  - **Phase:** live · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
 
