@@ -298,6 +298,12 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Pricing:** free.
   - **Phase:** live · **Reviewed:** Nov 2026
 
+- **[Fera Terra MCP](https://feraterra.app/docs)**: Hosted MCP server (`https://feraterra.app/mcp`) and open-source local STDIO package ([`mcp-server-feraterra`](https://github.com/FeraTerra/mcp-server-feraterra), MIT) exposing 19 read-only tools for Polymarket and Hyperliquid wallet execution audits, `@username` resolution, copy-trading follower slippage under live L2 depth, and binary complement book walks.
+  Read-only: it never holds keys or submits live orders, and walks live L2 asks, taker fees and reaction lag rather than mid-prices.
+  - **Best for:** checking whether a Polymarket trader's historical PnL survives taker fees, L2 book-walk slippage and 2-second follower delay before copying them.
+  - **Pricing:** free public tools without an API key; unmasked top leaderboard ranks and cloud webhook alerts from $2/day pass, $9/month, or $0.25 per call in USDC on Base via x402.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
