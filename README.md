@@ -403,6 +403,12 @@ Same outcome, different venues. A price gap observed on mid-prices is an **indic
   - **Pricing:** leaderboard sample without a key, 20,000 rows a day with a free account's key; fill feed $0.01 per wallet per hour; plans $4.99 / $14.99 / $39.99 a month.
   - **Phase:** live · **Reviewed:** Oct 2026
 
+- **[PerpMeter](https://perpmeter.com/screener-api/)**: Free, keyless JSON feeds, including a Polymarket meter of how profitable Polymarket wallets are positioned on live Bitcoin markets, plus separate Hyperliquid profitable-trader positioning feeds.
+  Static files rebuilt about every 10 minutes, CORS enabled.
+  - **Best for:** a quick read on profitable-wallet positioning in Polymarket Bitcoin markets.
+  - **Pricing:** free, no key.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
