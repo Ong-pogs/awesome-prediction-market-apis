@@ -298,6 +298,12 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Pricing:** free.
   - **Phase:** live · **Reviewed:** Nov 2026
 
+- **[PM Intel](https://api.polym.uk/)**: Pay-per-call HTTP API for agents with on-chain UMA dispute and resolution history, rule changes made after a market opened, and order flow on Polymarket markets.
+  Paid per call in USDC on Base via x402, with no key or account; most of the underlying datasets are also published as free JSON files linked from the API root.
+  - **Best for:** an agent that needs dated resolution facts (dispute reversal rates by category, live disputes, rule edits) before acting on a Polymarket price.
+  - **Pricing:** $0.003 to $0.25 per call in USDC on Base via x402; the free files cost nothing.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
