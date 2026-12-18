@@ -297,6 +297,12 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Best for:** letting an AI agent test order handling with no sign-up and nothing at risk.
   - **Pricing:** free.
   - **Phase:** live · **Reviewed:** Nov 2026
+- **[Polyrank](https://polyrank.app/developers)**: Polymarket trader analytics over a REST API, webhooks, x402 pay-per-call and an MCP server (`@polyrank/mcp`, also hosted at mcp.polyrank.app) with 36 tools.
+  Wallet skill scores, calibration, leaderboards and market consensus among ranked wallets; the `/v1/public` routes and 17 MCP tools need no key. The AI Lab tools (strategies, backtests, paper runs, all simulated) need a paid plan, and nothing places orders.
+  - **Best for:** agents that need to check a Polymarket wallet's record on skill rather than profit.
+  - **Licence:** MIT (`@polyrank/mcp`) · **Version:** `0.5.2`, published Nov 2026
+  - **Pricing:** free plan with 5k API requests a month; paid plans from $45/month ([pricing](https://polyrank.app/pricing)).
+  - **Phase:** live · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
 
