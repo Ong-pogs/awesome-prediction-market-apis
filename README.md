@@ -134,10 +134,11 @@ The hardest data to get, and where most integrations stall. Midpoints are cheap;
   - **Pricing:** free, open source.
   - **Phase:** live · **Reviewed:** Sep 2026
 
-- **[TickFoundry](https://tickfoundry.com/)**: Every order, book update and trade captured live from Polymarket and delivered as replayable history, including L1 quotes.
-  - **Best for:** firms that want the raw tape delivered rather than collected.
-  - **Pricing:** paid, with a published pricing page. Access is waitlisted.
-  - **Phase:** waitlist · **Reviewed:** Sep 2026
+- **[TickFoundry](https://tickfoundry.com/)**: Historical order books on every change (top of book, 10 or 25 levels a side), every trade and Polymarket on-chain fills, for Polymarket, Kalshi and Hyperliquid, as daily Parquet or CSV files or a REST API.
+  Books start 21 Feb 2026 on Polymarket, 27 Sep 2026 on Kalshi (trades from June 2021) and 25 Jan 2025 on Hyperliquid.
+  - **Best for:** backtests that need the whole book at each change, not periodic snapshots.
+  - **Pricing:** paid, from $29/month per venue on a published [pricing page](https://tickfoundry.com/pricing); a sample day downloads with no sign-up.
+  - **Phase:** live · **Reviewed:** Dec 2026
 
 - **[OrderbookTrade](https://www.orderbook.trade)**: Order book focused data service for prediction markets.
   - **Best for:** a second source when cross-checking depth.
