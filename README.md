@@ -26,7 +26,7 @@ Predictefy is unified prediction-market infrastructure: a single REST contract, 
 Every record carries honest-data fields (`asOf`, `provenance`, `capabilities`), and per-venue support is capability-qualified, so you read a venue's `has` map instead of discovering at runtime that a verb is unavailable. Cross-venue price gaps are labelled **indicative price discrepancies** unless a row passes a live executability assessment against real asks, depth, fees and resolution equivalence. Trading is non-custodial: Predictefy builds each order, and your funds stay in your own wallet or venue account.
 
 - **Best for:** building once against many venues instead of maintaining a client per exchange.
-- **Surface:** 92 REST operations · WebSocket streaming · [`@predictefy/sdk`](https://www.npmjs.com/package/@predictefy/sdk) · [`predictefy`](https://pypi.org/project/predictefy/) on PyPI · [`@predictefy/cli`](https://www.npmjs.com/package/@predictefy/cli) · [`@predictefy/mcp`](https://www.npmjs.com/package/@predictefy/mcp) with 60 tools by default
+- **Surface:** 130+ REST operations · WebSocket streaming · [`@predictefy/sdk`](https://www.npmjs.com/package/@predictefy/sdk) · [`predictefy`](https://pypi.org/project/predictefy/) on PyPI · [`@predictefy/cli`](https://www.npmjs.com/package/@predictefy/cli) · [`@predictefy/mcp`](https://www.npmjs.com/package/@predictefy/mcp) with 60 tools by default
 - **Pricing:** free plan with 25,000 credits monthly, refilled, no invite needed. Endpoint-weighted credits beyond that.
 - **Phase:** API live · packages on `1.0.0-beta.20` (npm) and `1.0.0b20` (PyPI), MIT.
 - **Reviewed:** Dec 2026
