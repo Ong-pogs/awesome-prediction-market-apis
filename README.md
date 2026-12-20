@@ -4,7 +4,7 @@
 
 ![Maintained](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)
-![Entries](https://img.shields.io/badge/entries-73-informational.svg)
+![Entries](https://img.shields.io/badge/entries-81-informational.svg)
 
 > A researched directory of the **developer side** of prediction markets: APIs, SDKs, MCP servers, historical order book data, and the agent tooling built on top of them.
 > Covering Polymarket, Kalshi, Manifold, Limitless, Smarkets and the wider forecasting ecosystem.
@@ -84,10 +84,11 @@ One integration, many venues.
   - **Best for:** reading the same fields from 12 venues without writing a client per venue.
   - **Pricing:** free, no key or signup; fair use 50 requests a second per IP.
   - **Phase:** live · **Reviewed:** Nov 2026
+
 - **[Slay Money API](https://www.slay.money/api)**: REST API, OpenAPI spec and remote MCP server that search, quote and trade Polymarket and Hyperliquid HIP-4 markets with one API key.
   New accounts get $1,000 of practice money on the live order books; per-order and daily limits are enforced on Slay's server and the trade API cannot withdraw funds.
   - **Best for:** agents and scripts that need to read and trade both venues through one key.
-  - **Pricing:** free to use; 0.15% per trade, buying on Hyperliquid has no fee, Polymarket adds its own fee on most markets.
+  - **Pricing:** 0.15% Slay fee per trade; buying on Hyperliquid has no venue fee, and Polymarket adds its own fee on most markets.
   - **Phase:** live · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
@@ -134,10 +135,10 @@ The hardest data to get, and where most integrations stall. Midpoints are cheap;
   - **Pricing:** free, open source.
   - **Phase:** live · **Reviewed:** Sep 2026
 
-- **[TickFoundry](https://tickfoundry.com/)**: Historical order books on every change (top of book, 10 or 25 levels a side), every trade and Polymarket on-chain fills, for Polymarket, Kalshi and Hyperliquid, as daily Parquet or CSV files or a REST API.
-  Books start 21 Feb 2026 on Polymarket, 27 Sep 2026 on Kalshi (trades from June 2021) and 25 Jan 2025 on Hyperliquid.
+- **[TickFoundry](https://tickfoundry.com/)**: Historical order books on every change (top of book, 10 or 25 levels a side) and every trade for Polymarket, Kalshi and Hyperliquid, as daily Parquet or CSV files or a REST API.
+  Books start 21 Feb 2026 on Polymarket, 27 Sep 2026 on Kalshi and 25 Jan 2025 on Hyperliquid. Kalshi trade history goes back to June 2021, and Polymarket on-chain fills come with the top plan.
   - **Best for:** backtests that need the whole book at each change, not periodic snapshots.
-  - **Pricing:** paid, from $29/month per venue on a published [pricing page](https://tickfoundry.com/pricing); a sample day downloads with no sign-up.
+  - **Pricing:** paid, from $29/month per venue on a published [pricing page](https://tickfoundry.com/pricing); a Polymarket sample day downloads with no sign-up.
   - **Phase:** live · **Reviewed:** Dec 2026
 
 - **[OrderbookTrade](https://www.orderbook.trade)**: Order book focused data service for prediction markets.
@@ -146,10 +147,10 @@ The hardest data to get, and where most integrations stall. Midpoints are cheap;
   - **Phase:** live · **Reviewed:** Sep 2026
 
 - **[outcometick](https://outcometick.com)**: Tick-level history of the Polymarket, Predict.fun and Kalshi crypto Up/Down markets, with the price feeds they settle on (Chainlink, and CF Benchmarks for Kalshi), order books and each market's strike and outcome, downloaded by API as checksummed CSV and JSONL (plus Parquet).
-  Polymarket also has trade prints and book updates between full-depth snapshots; Predict.fun books are snapshots only. Archived since June 2026, published two days behind.
-  - **Best for:** backtesting short-dated crypto Up/Down strategies and recomputing settlements from the Chainlink feed.
-  - **Pricing:** $10/mo per venue ($18 for both) for the newest 30 days; one-time date ranges from $0.40/day; free sample day per venue. API key required.
-  - **Phase:** live · **Reviewed:** Oct 2026
+  Polymarket also has trade prints and book updates between full-depth snapshots; Predict.fun books are snapshots only. Archived since June 2026 (Kalshi since December 2026).
+  - **Best for:** backtesting short-dated crypto Up/Down strategies and recomputing settlements from the settlement feed.
+  - **Pricing:** $10/mo per venue for the trailing 30 days. API key required.
+  - **Phase:** live · **Reviewed:** Dec 2026
 
 - **[Prediction Market Analysis](https://github.com/Jon-Becker/prediction-market-analysis)**: Open research repository analysing prediction market behaviour, with the analysis code published alongside.
   - **Best for:** reading a full methodology rather than trusting a chart.
@@ -303,6 +304,7 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Best for:** letting an AI agent test order handling with no sign-up and nothing at risk.
   - **Pricing:** free.
   - **Phase:** live · **Reviewed:** Nov 2026
+
 - **[Polyrank](https://polyrank.app/developers)**: Polymarket trader analytics over a REST API, webhooks, x402 pay-per-call and an MCP server (`@polyrank/mcp`, also hosted at mcp.polyrank.app) with 36 tools.
   Wallet skill scores, calibration, leaderboards and market consensus among ranked wallets; the `/v1/public` routes and 17 MCP tools need no key. The AI Lab tools (strategies, backtests, paper runs, all simulated) need a paid plan, and nothing places orders.
   - **Best for:** agents that need to check a Polymarket wallet's record on skill rather than profit.
@@ -310,20 +312,22 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Pricing:** free plan with 5k API requests a month; paid plans from $45/month ([pricing](https://polyrank.app/pricing)).
   - **Phase:** live · **Reviewed:** Dec 2026
 
-- **[Langbot](https://langbot.ai/)**: Hosted MCP server (`https://mcp.langbot.ai/mcp`) and Claude Code plugin with price history for every Kalshi and Polymarket market, plus a simulator that replays recorded Kalshi order books with Kalshi's fees and 250 ms / 2 s / 5 s delays.
+- **[Langbot](https://langbot.ai/)**: Hosted MCP server (`https://mcp.langbot.ai/mcp`) and Claude Code plugin with price history for every Kalshi and Polymarket market, plus a simulator that replays recorded Kalshi order books with Kalshi's fees at three reaction delays (250 ms, 2.25 s and 5.25 s by default).
   Paper and live bots run on the user's own Kalshi account under limits the user sets; Langbot never holds funds. Closed source; OAuth sign-in.
   - **Best for:** letting Claude, Cursor or Codex test a Kalshi strategy on recorded books before paper or live trading.
-  - **Pricing:** free tier; Pro $29/mo; no per-trade fees.
+  - **Pricing:** free tier; Pro $29/mo; Team $199/mo; flat fees, no per-trade fees.
+  - **Phase:** live · **Reviewed:** Dec 2026
 
 - **[PredictAsiaX MCP](https://predictasiax.com/learn/pax-mcp-integration)**: Hosted MCP server at `https://mcp.predictasiax.com/mcp` (Streamable HTTP; SSE at `/sse`) for PredictAsiaX: search markets, read order books and price history, read balances and positions, and place or cancel orders.
   Tools that read public market data and the docs need no credential; account and order tools take a Bearer API key. Listed in the official MCP Registry as `com.predictasiax/mcp`.
   - **Best for:** giving Claude, Cursor or another MCP client a USDT-settled venue to read and trade from one endpoint.
-  - **Pricing:** free; trading fees apply (see the venue entry below).
+  - **Pricing:** no separate charge listed for the server; trading fees apply (see the venue entry below).
+  - **Phase:** live · **Reviewed:** Dec 2026
 
 - **[PM Intel](https://api.polym.uk/)**: Pay-per-call HTTP API for agents with on-chain UMA dispute and resolution history, rule changes made after a market opened, and order flow on Polymarket markets.
   Paid per call in USDC on Base via x402, with no key or account; most of the underlying datasets are also published as free JSON files linked from the API root.
   - **Best for:** an agent that needs dated resolution facts (dispute reversal rates by category, live disputes, rule edits) before acting on a Polymarket price.
-  - **Pricing:** $0.003 to $0.25 per call in USDC on Base via x402; the free files cost nothing.
+  - **Pricing:** $0.01 to $25.00 per call in USDC on Base via x402; the free files cost nothing.
   - **Phase:** live · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
@@ -380,10 +384,10 @@ Same outcome, different venues. A price gap observed on mid-prices is an **indic
   - **Pricing:** not publicly listed.
   - **Phase:** live · **Reviewed:** Sep 2026
 
-- **[Dissonance.fi](https://dissonance.fi/)**: Matches the same event across Kalshi, Polymarket, Limitless, ProphetX and Novig and publishes modeled pair and bundle signals checked against taker fees and order-book depth, over REST and WebSocket.
-  Public OpenAPI docs at [dissonance.fi/docs](https://dissonance.fi/docs); a free real-time Telegram feed carries a subset of alerts.
+- **[Dissonance.fi](https://dissonance.fi/)**: Matches the same event across Kalshi, Polymarket, Limitless, ProphetX and Novig and publishes modeled pair and bundle signals checked against fees and order-book depth, over REST and WebSocket.
+  Public OpenAPI docs at [dissonance.fi/docs](https://dissonance.fi/docs); a free Telegram channel carries a subset of alerts.
   - **Best for:** consuming cross-venue gap signals in a bot without building the market-matching layer yourself.
-  - **Pricing:** Pro $19 / 30 days or a weekly plan, crypto prepaid, API included ([pricing](https://dissonance.fi/pricing)).
+  - **Pricing:** Pro $19 / 30 days ($9 until 31 Dec 2026), with 7 day and 90 day terms; USDC / USDT or BTC Lightning, prepaid, API included ([pricing](https://dissonance.fi/pricing)).
   - **Phase:** live · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
@@ -437,10 +441,10 @@ Same outcome, different venues. A price gap observed on mid-prices is an **indic
   - **Pricing:** leaderboard sample without a key, 20,000 rows a day with a free account's key; fill feed $0.01 per wallet per hour; plans $4.99 / $14.99 / $39.99 a month.
   - **Phase:** live · **Reviewed:** Oct 2026
 
-- **[NullClear](https://nullclear.com)**: Non-custodial Polymarket whale copy-tax auditor, 2026 category fee calculator, and EIP-712 pre-trade slippage/fee guardrail terminal.
-  Exposes a public Polymarket Copy-Tax & Whale Auditor API ([`https://nullclear.com/api/poly/config`](https://nullclear.com/api/poly/config)) for fee configuration and pre-trade policy checks.
-  - **Best for:** auditing Polymarket whale copyability and enforcing pre-trade fee and slippage guardrails.
-  - **Pricing:** free.
+- **[NullClear](https://nullclear.com)**: Polymarket whale copy-tax auditor, 2026 category fee calculator, and EIP-712 pre-trade slippage and fee guardrails.
+  Publishes a JSON config endpoint ([`https://nullclear.com/api/poly/config`](https://nullclear.com/api/poly/config)) with Polymarket fee rates and a default policy.
+  - **Best for:** auditing Polymarket whale copyability and setting pre-trade fee and slippage guardrails.
+  - **Pricing:** paid passes in USDC: Starter $39 for 30 days or $99 for 90 days; Pro $99 or $249.
   - **Phase:** live · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
@@ -590,7 +594,7 @@ The exchanges themselves, listed where a documented public API exists.
   - **Phase:** beta · **Reviewed:** Oct 2026
 
 - **[PredictAsiaX](https://docs.predictasiax.com)**: USDT-settled prediction market with documented REST and WebSocket APIs, published OpenAPI and AsyncAPI specs, and official Python ([`pax-api`](https://pypi.org/project/pax-api/)) and TypeScript ([`@predictasiax/api`](https://www.npmjs.com/package/@predictasiax/api)) clients, both MIT.
-  Public market data needs no key. `POST /v1/sandbox-keys` mints an anonymous 30-day sandbox key with $10 per-order and $100 daily caps; requests authenticate with a Bearer key or an HMAC signature.
+  Public data files and trader profiles need no key. `POST /v1/sandbox-keys` mints an anonymous 30-day sandbox key that trades in simulation with $10 per-order and $100 daily caps; requests authenticate with a Bearer key or an HMAC signature.
   - **Best for:** bots and agents that want a self-serve key on an Asia-focused venue.
   - **Pricing:** free API access; [taker fee](https://docs.predictasiax.com/fee-architecture) 0.08% to 0.20% of notional, highest near 50/50, with makers rebated 5% to 20% of it.
   - **Phase:** live · **Reviewed:** Dec 2026
