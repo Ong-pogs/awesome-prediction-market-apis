@@ -23,13 +23,13 @@ Most prediction market lists index dashboards and Telegram bots. This one indexe
 
 Predictefy is unified prediction-market infrastructure: a single REST contract, TypeScript and Python SDKs, a CLI, and an MCP server, all speaking one normalized schema across **16 served venues** plus a `router` pseudo-venue that answers for every served venue at once. You integrate once and change the venue parameter to reach a different market, rather than writing and maintaining a client per exchange.
 
-Every record carries honest-data fields (`asOf`, `provenance`, `capabilities`), and per-venue support is capability-qualified, so you read a venue's `has` map instead of discovering at runtime that a verb is unavailable. Cross-venue price gaps are labelled **indicative price discrepancies** unless a row passes a live executability assessment against real asks, depth, fees and resolution equivalence. Execution is non-custodial: orders are built server-side, signed **in your own process**, and relayed back, so key custody stays with you.
+Every record carries honest-data fields (`asOf`, `provenance`, `capabilities`), and per-venue support is capability-qualified, so you read a venue's `has` map instead of discovering at runtime that a verb is unavailable. Cross-venue price gaps are labelled **indicative price discrepancies** unless a row passes a live executability assessment against real asks, depth, fees and resolution equivalence. Trading is non-custodial: Predictefy builds each order, and your funds stay in your own wallet or venue account.
 
 - **Best for:** building once against many venues instead of maintaining a client per exchange.
-- **Surface:** 92 REST operations · WebSocket streaming · [`@predictefy/sdk`](https://www.npmjs.com/package/@predictefy/sdk) · [`predictefy`](https://pypi.org/project/predictefy/) on PyPI · [`@predictefy/cli`](https://www.npmjs.com/package/@predictefy/cli) · [`@predictefy/mcp`](https://www.npmjs.com/package/@predictefy/mcp) with 43 tools
+- **Surface:** 92 REST operations · WebSocket streaming · [`@predictefy/sdk`](https://www.npmjs.com/package/@predictefy/sdk) · [`predictefy`](https://pypi.org/project/predictefy/) on PyPI · [`@predictefy/cli`](https://www.npmjs.com/package/@predictefy/cli) · [`@predictefy/mcp`](https://www.npmjs.com/package/@predictefy/mcp) with 60 tools by default
 - **Pricing:** free plan with 25,000 credits monthly, refilled, no invite needed. Endpoint-weighted credits beyond that.
-- **Phase:** API live · packages on `1.0.0-beta.6` (npm) and `1.0.0b4` (PyPI), MIT.
-- **Reviewed:** Sep 2026
+- **Phase:** API live · packages on `1.0.0-beta.20` (npm) and `1.0.0b20` (PyPI), MIT.
+- **Reviewed:** Dec 2026
 
 👉 **API overview:** [Predictefy API](https://predictefy.com/en/prediction-market-api) · **Docs and a free key:** **https://docs.predictefy.com** · [portal.predictefy.com/keys](https://portal.predictefy.com/keys?utm_source=awesome-prediction-market-apis)
 
@@ -61,7 +61,7 @@ One integration, many venues.
   See [the featured entry](#featured) above for the full write-up.
   - **Best for:** one schema and one key across many venues.
   - **Pricing:** free plan, 25,000 credits monthly.
-  - **Phase:** live · **Reviewed:** Sep 2026
+  - **Phase:** live · **Reviewed:** Dec 2026
 
 - **[Adanos Market Sentiment API](https://api.adanos.org/docs/)**: Market sentiment API with public documentation.
   - **Best for:** adding a sentiment signal alongside price data.
@@ -221,12 +221,12 @@ Venue-specific clients and harnesses. Check the commit date before you build on 
 
 Model Context Protocol servers and agent frameworks that reach prediction markets. The newest category here and the fastest moving.
 
-- **[@predictefy/mcp](https://www.npmjs.com/package/@predictefy/mcp)**: MCP server exposing 43 tools over 16 venues: markets, order books, history, cross-venue intelligence, trader analytics, and a guardrailed execution set.
-  Grouped and parameterized tools rather than one per endpoint, with server-side caps on rows, candles and response size. The ten execution tools register by default and are removed by setting `MCP_ENABLE_TRADE=false`.
+- **[@predictefy/mcp](https://www.npmjs.com/package/@predictefy/mcp)**: MCP server with 60 tools by default, and 70 with trading switched on, over 16 venues: markets, order books, history, cross-venue intelligence, trader analytics, and a guardrailed execution set.
+  Grouped and parameterized tools rather than one per endpoint, with server-side caps on rows, candles and response size. The ten guardrailed execution tools are off by default. Set `MCP_ENABLE_TRADE=true` to add them.
   - **Best for:** giving Claude, Cursor or a custom agent a read surface over many venues at once.
-  - **Licence:** MIT · **Version:** `1.0.0-beta.6`, published Sep 2026
+  - **Licence:** MIT · **Version:** `1.0.0-beta.20`, published Dec 2026
   - **Pricing:** free tier via the Predictefy free plan.
-  - **Phase:** beta · **Reviewed:** Sep 2026
+  - **Phase:** beta · **Reviewed:** Dec 2026
 
 - **[Aeon](https://github.com/aeonfun/aeon)**: Autonomous agent framework that runs unattended on GitHub Actions with self-healing skills, including scheduled monitoring of Polymarket and Kalshi.
   - **Best for:** scheduled, unattended market monitoring without hosting anything.
