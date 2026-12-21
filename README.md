@@ -343,7 +343,7 @@ Same outcome, different venues. A price gap observed on mid-prices is an **indic
 - **[Predictefy](https://predictefy.com/en/arbitrage)**: Matches the same outcome across 16+ venues and returns the price gaps through one API and the TypeScript and Python SDKs, with an arbitrage terminal for traders.
   See [the featured entry](#featured) above for the full write-up.
   - **Best for:** price gaps across many venues from one key.
-  - **Pricing:** matched-pair price gap feed from the Advanced plan ($48.88 a month); full price gap feed on the Pro plan ($149 a month).
+  - **Pricing:** a matched-pair price gap feed on every plan, the $0 plan included; the full price gap feed and the arbitrage API feed on the Pro plan ($149 a month).
   - **Phase:** live · **Reviewed:** Dec 2026
 
 - **[Can I Bet In?](https://canibetin.com)**: Matches the same outcome across Kalshi, Polymarket and PredictIt about every 60 seconds, with a public JSON feed and a sourced-and-dated US legality map.
