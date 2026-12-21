@@ -340,6 +340,12 @@ Model Context Protocol servers and agent frameworks that reach prediction market
 
 Same outcome, different venues. A price gap observed on mid-prices is an **indicative discrepancy**, not an executable trade, until it is checked against live asks, depth, fees and resolution equivalence.
 
+- **[Predictefy](https://predictefy.com/en/arbitrage)**: Matches the same outcome across 16+ venues and returns the price gaps through one API and the TypeScript and Python SDKs, with an arbitrage terminal for traders.
+  See [the featured entry](#featured) above for the full write-up.
+  - **Best for:** price gaps across many venues from one key.
+  - **Pricing:** matched-pair price gap feed from the Advanced plan ($48.88 a month); full price gap feed on the Pro plan ($149 a month).
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 - **[Can I Bet In?](https://canibetin.com)**: Matches the same outcome across Kalshi, Polymarket and PredictIt about every 60 seconds, with a public JSON feed and a sourced-and-dated US legality map.
   Gaps shown are mid-price discrepancies until checked against live depth, fees and resolution wording.
   - **Best for:** a no-signup, no-key snapshot of the same outcome across three venues, and whether a US resident can use those venues.
