@@ -533,6 +533,12 @@ Reference implementations. Read the licence and the last commit date before runn
   - **Licence:** MIT · **Stars:** 723 · **Last commit:** Sep 2026
   - **Phase:** live · **Reviewed:** Sep 2026
 
+- **[PolyOracleWatch](https://polyoracle-watch.hype-support.workers.dev)**: Polygon monitor for Polymarket UMA `ManagedOptimisticOracleV2` proposals, disputes, and settlements plus `$5k+` `ExchangeV3`/`NegRisk_v2` whale fills.
+  Publishes a free 15-minute delayed public RSS 2.0 feed ([`/rss.xml`](https://polyoracle-watch.hype-support.workers.dev/rss.xml)), self-service webhooks, and an MIT UTF-8 `ancillaryData` decoder, poller, and n8n workflow kit ([`polyoracle-watch-alerts`](https://github.com/jimmyhype/polyoracle-watch-alerts)).
+  - **Best for:** feeding Polymarket UMA dispute and `$5k+` whale-fill events into Discord, Slack, or n8n pipelines.
+  - **Pricing:** free 15-min delayed web dashboard, RSS feed, and MIT starter kit; 0-delay feed & webhooks $19/mo or $59 lifetime (USDC).
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
