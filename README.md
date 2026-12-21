@@ -277,10 +277,10 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Pricing:** free, open source.
   - **Phase:** live · **Reviewed:** Sep 2026
 
-- **[Polyrama](https://polyrama.io/)**: Live Polymarket and Kalshi tracking with 24-hour movers and smart-money views, with an accompanying MCP server.
-  - **Best for:** a quick movers feed inside a chat client.
-  - **Pricing:** not publicly listed.
-  - **Phase:** beta · **Reviewed:** Sep 2026
+- **[Polyrama](https://polyrama.io/)** ([GitHub](https://github.com/vadymzh/polyrama)): Read-only Polymarket and Kalshi analytics terminal, REST `/api/v1`, and FastMCP server (`polyrama mcp`) covering live odds, 24h movers, whale signals, trader leaderboards, and 40+ venue volume comparisons.
+  - **Best for:** developers and AI agents needing free, read-only Polymarket & Kalshi market/trader intelligence via MCP or REST.
+  - **Pricing:** free.
+  - **Phase:** live · **Reviewed:** Dec 2026
 
 - **[HostDeFi](https://hostdefi.com/docs/api/)**: Hosted MCP server exposing Polymarket market listings and 24-hour odds history, alongside multi-chain token-risk and EVM swap tools.
   - **Best for:** lightweight Polymarket odds monitoring inside an agent that also needs token-risk checks.
@@ -525,9 +525,9 @@ Reference implementations. Read the licence and the last commit date before runn
   - **Pricing:** free and paid tiers.
   - **Phase:** live · **Reviewed:** Sep 2026
 
-- **[Polyrama](https://polyrama.io/)**: Biggest 24-hour movers and top-trader views across Polymarket and Kalshi.
-  - **Pricing:** not publicly listed.
-  - **Phase:** beta · **Reviewed:** Sep 2026
+- **[Polyrama](https://polyrama.io/signals)**: Public live whale-print, price-jolt, volume-spike, and mispricing feed plus 24-hour movers across Polymarket and Kalshi.
+  - **Pricing:** free.
+  - **Phase:** live · **Reviewed:** Dec 2026
 
 - **[Aeon](https://github.com/aeonfun/aeon)**: Scheduled skills that monitor Polymarket and Kalshi and alert on probability shifts, running unattended on GitHub Actions.
   - **Licence:** MIT · **Stars:** 723 · **Last commit:** Sep 2026
