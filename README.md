@@ -458,6 +458,7 @@ Same outcome, different venues. A price gap observed on mid-prices is an **indic
 ---
 
 <a name="trading-bots--market-making"></a>
+- [PolyPulse CLOB Scanner](https://github.com/devtino2605/polypulse-clob-scanner) - Python CLI and browser scanner ranking Polymarket CLOB liquidity-reward pools by quadratic spread efficiency and competing orderbook depth.
 
 ## ⚙️ Trading Bots & Market Making
 
