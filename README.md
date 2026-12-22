@@ -336,6 +336,12 @@ Model Context Protocol servers and agent frameworks that reach prediction market
 
 <a name="cross-venue-comparison--price-gaps"></a>
 
+- **[PrognosX MCP](https://prognosx.com/en/mcp)**: Remote Streamable HTTP MCP server (`https://prognosx.com/mcp`, 11 tools, no authentication required) exposing Polymarket sports market prices, large-bet activity, wallet records, and a daily 5-AI sports forecast league (Grok, Claude, ChatGPT, DeepSeek, Gemini).
+  Connects directly from Claude, Cursor, ChatGPT, and VS Code without local installation.
+  - **Best for:** querying live Polymarket sports markets, large trades, and 5-AI match predictions from an AI assistant.
+  - **Pricing:** free MCP endpoint; web app has a free tier and paid Pro/Ultra plans on [prognosx.com](https://prognosx.com/en).
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 ## 🔀 Cross-Venue Comparison & Price Gaps
 
 Same outcome, different venues. A price gap observed on mid-prices is an **indicative discrepancy**, not an executable trade, until it is checked against live asks, depth, fees and resolution equivalence.
