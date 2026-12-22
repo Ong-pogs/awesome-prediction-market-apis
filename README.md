@@ -525,6 +525,11 @@ Reference implementations. Read the licence and the last commit date before runn
   - **Licence:** MIT · **Stars:** 13 · **Last commit:** Jan 2026
   - **Phase:** stale · **Reviewed:** Sep 2026
 
+- **[PolyPulse CLOB Scanner](https://github.com/devtino2605/polypulse-clob-scanner)**: Python CLI and browser scanner ranking Polymarket CLOB liquidity-reward pools by quadratic spread efficiency and competing orderbook depth.
+  - **Best for:** market makers evaluating Polymarket liquidity-reward pools and spread competition before quoting.
+  - **Licence:** MIT · **Stars:** 0 · **Last commit:** Dec 2026
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
