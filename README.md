@@ -453,6 +453,12 @@ Same outcome, different venues. A price gap observed on mid-prices is an **indic
   - **Pricing:** paid passes in USDC: Starter $39 for 30 days or $99 for 90 days; Pro $99 or $249.
   - **Phase:** live · **Reviewed:** Dec 2026
 
+- **[ROWNDTECH](https://rowndtech.com/)**: Live air temperature for 81 airports used by weather prediction markets, a new figure every minute over REST and WebSocket.
+  Each value comes in tenths with °C and °F, a spread in °C, and the day high and low with the time they were reached.
+  - **Best for:** weather market bots and dashboards that need the airport temperature between official reports.
+  - **Pricing:** $29, $49 and $99 a month on a published pricing page; free 3-day demo.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
