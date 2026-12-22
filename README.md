@@ -4,7 +4,7 @@
 
 ![Maintained](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)
-![Entries](https://img.shields.io/badge/entries-83-informational.svg)
+![Entries](https://img.shields.io/badge/entries-85-informational.svg)
 
 > A researched directory of the **developer side** of prediction markets: APIs, SDKs, MCP servers, historical order book data, and the agent tooling built on top of them.
 > Covering Polymarket, Kalshi, Manifold, Limitless, Smarkets and the wider forecasting ecosystem.
@@ -83,7 +83,7 @@ One integration, many venues.
   No key or account, CC BY 4.0. Price and 24h volume history by market for 24h, 7d, 30d or all time.
   - **Best for:** reading the same fields from 14 venues without writing a client per venue.
   - **Pricing:** free, no key or signup; fair use 50 requests a second per IP.
-  - **Phase:** live · **Reviewed:** Nov 2026
+  - **Phase:** live · **Reviewed:** Dec 2026
 
 - **[Slay Money API](https://www.slay.money/api)**: REST API, OpenAPI spec and remote MCP server that search, quote and trade Polymarket and Hyperliquid HIP-4 markets with one API key.
   New accounts get $1,000 of practice money on the live order books; per-order and daily limits are enforced on Slay's server and the trade API cannot withdraw funds.
@@ -277,8 +277,8 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Pricing:** free, open source.
   - **Phase:** live · **Reviewed:** Sep 2026
 
-- **[Polyrama](https://polyrama.io/)** ([GitHub](https://github.com/vadymzh/polyrama)): Read-only Polymarket and Kalshi analytics terminal, REST `/api/v1`, and FastMCP server (`polyrama mcp`) covering live odds, 24h movers, whale signals, trader leaderboards, and 40+ venue volume comparisons.
-  - **Best for:** developers and AI agents needing free, read-only Polymarket & Kalshi market/trader intelligence via MCP or REST.
+- **[Polyrama](https://polyrama.io/)**: Read-only Polymarket and Kalshi data over REST and an MCP server: live odds, 24-hour movers, whale signals and trader leaderboards, plus a volume comparison across venues.
+  - **Best for:** reading Polymarket and Kalshi market and trader data from an agent or a script.
   - **Pricing:** free.
   - **Phase:** live · **Reviewed:** Dec 2026
 
@@ -357,6 +357,11 @@ Same outcome, different venues. A price gap observed on mid-prices is an **indic
   - **Best for:** a no-signup, no-key snapshot of the same outcome across three venues, and whether a US resident can use those venues.
   - **Pricing:** free.
   - **Phase:** live · **Reviewed:** Nov 2026
+
+- **[Predxy](https://predxy.com)**: Read-only index that matches the same question across prediction market venues and returns one volume-weighted probability per question, with [API docs](https://predxy.com/developers) and a [free MCP server](https://predxy.com/mcp) that needs no key.
+  - **Best for:** one combined probability per question inside an app or an agent.
+  - **Pricing:** MCP server free; API pricing not publicly listed.
+  - **Phase:** live · **Reviewed:** Dec 2026
 
 - **[PolyKal Fees](https://polymarket-kalshi.com/fee-schedule/)**: Free JSON of current Kalshi and Polymarket trading-fee rates, formulas and per-category constants, each with a primary source and a verification date, including Polymarket's declared-vs-on-chain-verified rates.
   - **Best for:** wiring correct, dated fee constants into a bot without scraping two vendor docs.
@@ -525,8 +530,8 @@ Reference implementations. Read the licence and the last commit date before runn
   - **Licence:** MIT · **Stars:** 13 · **Last commit:** Jan 2026
   - **Phase:** stale · **Reviewed:** Sep 2026
 
-- **[PolyPulse CLOB Scanner](https://github.com/devtino2605/polypulse-clob-scanner)**: Python CLI and browser scanner ranking Polymarket CLOB liquidity-reward pools by quadratic spread efficiency and competing orderbook depth.
-  - **Best for:** market makers evaluating Polymarket liquidity-reward pools and spread competition before quoting.
+- **[PolyPulse CLOB Scanner](https://github.com/devtino2605/polypulse-clob-scanner)**: Python CLI that ranks Polymarket liquidity-reward pools by daily reward against the smallest order that qualifies, plus a browser calculator for your share of a pool.
+  - **Best for:** picking a Polymarket reward pool that fits a small market-making budget.
   - **Licence:** MIT · **Stars:** 0 · **Last commit:** Dec 2026
   - **Phase:** live · **Reviewed:** Dec 2026
 
@@ -542,7 +547,7 @@ Reference implementations. Read the licence and the last commit date before runn
   - **Pricing:** free and paid tiers.
   - **Phase:** live · **Reviewed:** Sep 2026
 
-- **[Polyrama](https://polyrama.io/signals)**: Public live whale-print, price-jolt, volume-spike, and mispricing feed plus 24-hour movers across Polymarket and Kalshi.
+- **[Polyrama](https://polyrama.io/signals)**: Public live feed of whale trades, price jumps, volume spikes and basket prices that do not add up to $1, across Polymarket and Kalshi.
   - **Pricing:** free.
   - **Phase:** live · **Reviewed:** Dec 2026
 
