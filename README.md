@@ -4,7 +4,7 @@
 
 ![Maintained](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)
-![Entries](https://img.shields.io/badge/entries-81-informational.svg)
+![Entries](https://img.shields.io/badge/entries-83-informational.svg)
 
 > A researched directory of the **developer side** of prediction markets: APIs, SDKs, MCP servers, historical order book data, and the agent tooling built on top of them.
 > Covering Polymarket, Kalshi, Manifold, Limitless, Smarkets and the wider forecasting ecosystem.
@@ -330,17 +330,17 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Pricing:** $0.01 to $25.00 per call in USDC on Base via x402; the free files cost nothing.
   - **Phase:** live · **Reviewed:** Dec 2026
 
-[↑ Back to top](#top)
-
----
-
-<a name="cross-venue-comparison--price-gaps"></a>
-
 - **[PrognosX MCP](https://prognosx.com/en/mcp)**: Remote Streamable HTTP MCP server (`https://prognosx.com/mcp`, 11 tools, no authentication required) exposing Polymarket sports market prices, large-bet activity, wallet records, and a daily 5-AI sports forecast league (Grok, Claude, ChatGPT, DeepSeek, Gemini).
   Connects directly from Claude, Cursor, ChatGPT, and VS Code without local installation.
   - **Best for:** querying live Polymarket sports markets, large trades, and 5-AI match predictions from an AI assistant.
   - **Pricing:** free MCP endpoint; web app has a free tier and paid Pro/Ultra plans on [prognosx.com](https://prognosx.com/en).
   - **Phase:** live · **Reviewed:** Dec 2026
+
+[↑ Back to top](#top)
+
+---
+
+<a name="cross-venue-comparison--price-gaps"></a>
 
 ## 🔀 Cross-Venue Comparison & Price Gaps
 
