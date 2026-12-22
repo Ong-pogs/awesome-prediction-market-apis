@@ -79,9 +79,9 @@ One integration, many venues.
   - **Pricing:** not publicly listed on the example page; see Bitquery's own plans.
   - **Phase:** live · **Reviewed:** Sep 2026
 
-- **[pdata](https://pdata.world/agents)**: Read-only REST API, hosted MCP server, nightly bulk files and Postgres endpoint with prices, 24h volume and results for 12 venues (Polymarket, Kalshi, Manifold, Myriad, Limitless, Predict, Opinion, Gemini, Hyperliquid, MNX, Seer, XO Market) in one schema.
+- **[pdata](https://pdata.world/agents)**: Read-only REST API, hosted MCP server, nightly bulk files and Postgres endpoint with prices, 24h volume and results for 14 venues (Polymarket, Kalshi, Manifold, Myriad, Limitless, Predict, Opinion, Gemini, Hyperliquid, MNX, Seer, XO Market, Polymarket US, Crypto.com) in one schema.
   No key or account, CC BY 4.0. Price and 24h volume history by market for 24h, 7d, 30d or all time.
-  - **Best for:** reading the same fields from 12 venues without writing a client per venue.
+  - **Best for:** reading the same fields from 14 venues without writing a client per venue.
   - **Pricing:** free, no key or signup; fair use 50 requests a second per IP.
   - **Phase:** live · **Reviewed:** Nov 2026
 
