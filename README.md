@@ -152,6 +152,12 @@ The hardest data to get, and where most integrations stall. Midpoints are cheap;
   - **Pricing:** $10/mo per venue for the trailing 30 days. API key required.
   - **Phase:** live · **Reviewed:** Dec 2026
 
+- **[Kalshi Eye](https://kalshieye.com/)**: Full order books (every recorded change) and trades for Kalshi, Polymarket and Limitless, plus Coinbase and Kraken books and the CF Benchmarks and Chainlink prices crypto markets settle on, as daily Parquet files with a REST API, Python client and MCP server.
+  History starts October 2026; Coinbase, Kraken and CF Benchmarks start November 2026. The Python client loads Kalshi books into NautilusTrader and hftbacktest.
+  - **Best for:** backtests that need full depth on several venues on one clock.
+  - **Pricing:** free tier with a sample day; trades and top of book from $79/month, full order books from $149/month on a published [pricing page](https://kalshieye.com/pricing/). API key required.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 - **[Prediction Market Analysis](https://github.com/Jon-Becker/prediction-market-analysis)**: Open research repository analysing prediction market behaviour, with the analysis code published alongside.
   - **Best for:** reading a full methodology rather than trusting a chart.
   - **Licence:** MIT · **Stars:** 3.8k · **Last commit:** Aug 2026
