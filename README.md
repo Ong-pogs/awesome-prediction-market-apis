@@ -117,6 +117,12 @@ The hardest data to get, and where most integrations stall. Midpoints are cheap;
   - **Pricing:** free tier and a published pricing page; API key required.
   - **Phase:** live · **Reviewed:** Sep 2026
 
+- **[DepthFeed](https://depthfeed.com)**: Recorded and live order book snapshots for Polymarket and Kalshi over REST, WebSocket and MCP, plus daily Parquet files.
+  Book history starts in January 2026. Kalshi has missing and thin days, [listed by date](https://depthfeed.com/bulk-data).
+  - **Best for:** measuring spread, depth and slippage in past markets.
+  - **Pricing:** free tier with 7 days of history; paid from $29/month; API key required.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 - **[PolyBackTest](https://polybacktest.com/)**: Polymarket dataset with full historical order book depth at one-minute resolution, built for strategy backtesting.
   - **Best for:** minute-resolution backtests where per-tick fidelity is not required.
   - **Pricing:** free tier and a published pricing page; API key required.
