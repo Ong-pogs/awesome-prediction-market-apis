@@ -476,6 +476,13 @@ Same outcome, different venues. A price gap observed on mid-prices is an **indic
 
 <a name="trading-bots--market-making"></a>
 
+- **[PolyHypeLedger (`polyhype-tax-checker`)](https://github.com/jimmyhype/polyhype-tax-checker)**: Zero-dependency Node.js CLI and hosted CSV normalizer for 2026 Polymarket Data API v2 (`SPLIT`/`MERGE`/`REDEEM`, `$0` expirations) and un-netted dual-column Hyperliquid funding rollups.
+  Exports Koinly, CoinTracker, Awaken Tax, and raw hourly audit CSVs via the hosted web app ([`polyhype-ledger.hype-support.workers.dev`](https://polyhype-ledger.hype-support.workers.dev)) with no signup or server-side trade storage.
+  - **Best for:** auditing Hyperliquid hourly funding row bloat and normalizing Polymarket `SPLIT`/`MERGE`/`REDEEM` tax exports locally or via web.
+  - **Licence:** MIT · **Stars:** 0 · **Last commit:** Dec 2026
+  - **Pricing:** free MIT CLI, web preview, and Koinly tier calculator; hosted full-ZIP USDC unlock $9 / $15 / $29.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 ## ⚙️ Trading Bots & Market Making
 
 Reference implementations. Read the licence and the last commit date before running anything with funds behind it.
