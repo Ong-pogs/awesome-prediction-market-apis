@@ -4,7 +4,7 @@
 
 ![Maintained](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)
-![Entries](https://img.shields.io/badge/entries-85-informational.svg)
+![Entries](https://img.shields.io/badge/entries-86-informational.svg)
 
 > A researched directory of the **developer side** of prediction markets: APIs, SDKs, MCP servers, historical order book data, and the agent tooling built on top of them.
 > Covering Polymarket, Kalshi, Manifold, Limitless, Smarkets and the wider forecasting ecosystem.
