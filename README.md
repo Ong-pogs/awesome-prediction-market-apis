@@ -91,6 +91,12 @@ One integration, many venues.
   - **Pricing:** 0.15% Slay fee per trade; buying on Hyperliquid has no venue fee, and Polymarket adds its own fee on most markets.
   - **Phase:** live · **Reviewed:** Dec 2026
 
+- **[MatchWire](https://matchwire.win/docs/)**: REST, SSE and MCP mapping layer that returns one row per sports game matched across Kalshi, Polymarket US, Polymarket International, Predict.fun and SX Bet, with each venue's own market ID.
+  Mapping only, with no prices or order books. Winners, spreads, totals and props are matched, and an API key is required.
+  - **Best for:** joining the same sports market across venues before reading prices from each venue directly.
+  - **Pricing:** from $99 a month; 14-day trial on the Starter plan, card required.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
