@@ -223,6 +223,12 @@ Venue-specific clients and harnesses. Check the commit date before you build on 
   - **Pricing:** SDK free and open source. Positions pay protocol fees (entry, time-based, liquidation); the integrating app sets its own origination fee.
   - **Phase:** live · **Reviewed:** Sep 2026
 
+- **[polymarket-clob-v2-starter](https://github.com/adityawirawan002/polymarket-clob-v2-starter)**: Zero-dependency ESM and TypeScript client for non-custodial Polymarket CLOB V2 EIP-712 order construction, orderbook inspection, and Quarter-Kelly binary stake sizing, with an interactive browser playground.
+  - **Best for:** TypeScript and Node.js developers building non-custodial Polymarket CLOB V2 order flows without heavyweight SDK dependencies.
+  - **Licence:** MIT · **Stars:** 0 · **Last commit:** Dec 2026
+  - **Pricing:** free, open source; optional Sharp builder attribution defaults to 15 bps taker / 5 bps maker on routed orders and can be overridden in config.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 
 [↑ Back to top](#top)
 
