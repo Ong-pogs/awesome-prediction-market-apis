@@ -91,6 +91,11 @@ One integration, many venues.
   - **Pricing:** 0.15% Slay fee per trade; buying on Hyperliquid has no venue fee, and Polymarket adds its own fee on most markets.
   - **Phase:** live · **Reviewed:** Dec 2026
 
+- **[ParlayAPI](https://parlay-api.com/docs)**: REST API with sportsbook odds from about 30 sportsbooks, exchanges and fantasy apps, plus Polymarket match prices.
+  - **Best for:** developers comparing sportsbook prices with prediction markets.
+  - **Pricing:** free plan of 1,000 credits a month, no card; paid plans from $5 a month ([pricing](https://parlay-api.com/pricing)). API key required.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
