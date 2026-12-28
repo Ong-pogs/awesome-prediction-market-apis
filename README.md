@@ -346,6 +346,10 @@ Model Context Protocol servers and agent frameworks that reach prediction market
 
 ---
 
+- **[Olsig Public Intelligence MCP](https://olsig.io/mcp)**: Read-only hosted Streamable HTTP MCP server (`https://olsig.io/mcp`, [GitHub stdio bridge](https://github.com/jjongguet-org/olsig-mcp)) with 14 tools covering live prediction-market probabilities, cross-venue spreads, `$10K+` directional flows, cross-asset macro impact analysis (`analyze_macro_impact`), and settled Brier calibration receipts.
+  - **Best for:** connecting Claude, Cursor, Codex, or ChatGPT to live prediction-market probabilities plus macro spillover and calibration records without API keys or trade execution risk.
+  - **Pricing:** Free, zero-auth read-only (no API key required; listed in the Official MCP Registry as `io.olsig/public-intelligence`).
+
 <a name="cross-venue-comparison--price-gaps"></a>
 
 ## 🔀 Cross-Venue Comparison & Price Gaps
