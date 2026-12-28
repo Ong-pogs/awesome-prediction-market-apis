@@ -342,6 +342,12 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Pricing:** free MCP endpoint; web app has a free tier and paid Pro/Ultra plans on [prognosx.com](https://prognosx.com/en).
   - **Phase:** live · **Reviewed:** Dec 2026
 
+- **[LazyEdge](https://lazyedge.net/mcp)**: Hosted MCP server and REST API with one model's NBA and NFL win probabilities and player projections beside live prediction market prices.
+  Read only, and it places no trades. Every pregame winner is graded on the final score at [lazyedge.net/results](https://lazyedge.net/results).
+  - **Best for:** asking an assistant how a sports model compares with a game's market price.
+  - **Pricing:** the MCP server opens one NBA game a day, and one NFL game on NFL days, with no key; every game in the server from $4.99 for seven days; the REST API is $49.99 a month.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
