@@ -342,6 +342,11 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Pricing:** free MCP endpoint; web app has a free tier and paid Pro/Ultra plans on [prognosx.com](https://prognosx.com/en).
   - **Phase:** live · **Reviewed:** Dec 2026
 
+- **[Sloppy Stakes Edge MCP](https://sloppystakes.co/for-agents)**: This MCP server lets agents search the Edge library for prediction market tools, read full entries, and retrieve test cases and results without signing in.
+  - **Best for:** developers who want to inspect the test inputs and pass criteria before choosing a tool for a specific job.
+  - **Pricing:** free, no sign-in.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
