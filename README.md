@@ -223,6 +223,12 @@ Venue-specific clients and harnesses. Check the commit date before you build on 
   - **Pricing:** SDK free and open source. Positions pay protocol fees (entry, time-based, liquidation); the integrating app sets its own origination fee.
   - **Phase:** live · **Reviewed:** Sep 2026
 
+- **[polyedge-audit](https://github.com/tibo-official/polyedge-audit)**: Zero-dependency Python 3.9+ CLI & reproducible benchmark bundles for V1+V2 migration-safe Polymarket wallet ledger & `/v2/positions` PnL reconciliation across CTF Exchange (`0xE111…996B`), Neg Risk CTF Exchange (`0xe222…0F59`), and Protocol V2 ExchangeV3 (`0xe333…00Aa`) / `PositionManager` events, plus live CLOB L2 VWAP slippage and `$200k` weighted-volume maker-rebate tier audits.
+  - **Best for:** reconciling V1 CTF + Protocol V2 `PositionManager`/`Router`/`NegRisk` fills stamped with a Polygon cutoff block, and screening copy-trade slippage or maker-rebate drag without third-party dependencies.
+  - **Pricing:** CLI & offline benchmark bundles free and open source (MIT); optional V1+V2 migration-safe wallet ledger reconciliation packs from `$49 USDC` (`<=25` wallets, one-off).
+  - **Licence:** MIT · **Stars:** 0 · **Last commit:** Dec 2026
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 
 [↑ Back to top](#top)
 
