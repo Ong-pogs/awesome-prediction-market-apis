@@ -158,6 +158,12 @@ The hardest data to get, and where most integrations stall. Midpoints are cheap;
   - **Pricing:** $10/mo per venue for the trailing 30 days. API key required.
   - **Phase:** live · **Reviewed:** Dec 2026
 
+- **[Sardaukar Data](https://sardaukar.ai)**: Hourly Zstd Parquet archives of L2 order books and trades for Polymarket Global, Polymarket US, Kalshi, Hyperliquid (HIP-4, HIP-3, Main-Dex Perps, Spot), and PopDEX, plus hourly cross-venue event mapping and rule diffs.
+  Live hourly capture started December 2026; historical trade archives reach back to 2020 on Polymarket Global (wallet-tagged fills) and June 2021 on Kalshi. Local Python replay via MIT-licensed [preddata-sdk](https://github.com/sardaukardsb/preddata-sdk).
+  - **Best for:** DuckDB or Polars backtests and deterministic local L2 book replay across prediction markets and Hyperliquid.
+  - **Pricing:** free 1st-of-month Parquet samples and US series metadata without an API key; paid plans from $350/month Academic ($650 Solo, $1,500 Pro, $4,500 Fund) on the [pricing page](https://sardaukar.ai/#pricing).
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 - **[Prediction Market Analysis](https://github.com/Jon-Becker/prediction-market-analysis)**: Open research repository analysing prediction market behaviour, with the analysis code published alongside.
   - **Best for:** reading a full methodology rather than trusting a chart.
   - **Licence:** MIT · **Stars:** 3.8k · **Last commit:** Aug 2026
