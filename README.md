@@ -478,6 +478,11 @@ Same outcome, different venues. A price gap observed on mid-prices is an **indic
 
 [↑ Back to top](#top)
 
+- **[EVDESK](https://evdesk.ai/)**: A trading desk for Kalshi that shows how long resting orders have waited, your place in line and large orders across the exchange, and places orders on Kalshi from your own account.
+  - **Best for:** Kalshi traders who want more than the best bid and ask.
+  - **Pricing:** $149 a month, or $199 a month with a larger AI analyst allowance, both after a 3-day free trial. Calculators and guides are free.
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 ---
 
 <a name="trading-bots--market-making"></a>
