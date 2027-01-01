@@ -95,6 +95,12 @@ One integration, many venues.
 
 ---
 
+- **[PropLine](https://prop-line.com)**: Sports odds API that returns Kalshi, Polymarket and 11 other exchanges beside sportsbook prices for the same game, in one schema.
+  Sports markets only. Also grades player props against official box scores.
+  - **Best for:** comparing exchange prices with sportsbook prices on sports events.
+  - **Pricing:** free plan, 1,000 requests a day; paid from $9/month.
+  - **Phase:** live · **Reviewed:** Jan 2027
+
 <a name="historical-order-book--tick-data"></a>
 
 ## 📡 Historical Order Book & Tick Data
