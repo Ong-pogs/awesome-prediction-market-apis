@@ -342,6 +342,13 @@ Model Context Protocol servers and agent frameworks that reach prediction market
   - **Pricing:** free MCP endpoint; web app has a free tier and paid Pro/Ultra plans on [prognosx.com](https://prognosx.com/en).
   - **Phase:** live · **Reviewed:** Dec 2026
 
+- **[TerryCalls API and MCP](https://terrycalls.com/developers?utm_source=github&utm_campaign=directory)**: Read-only JSON API and hosted MCP server for short Up or Down windows on Polymarket US and Kalshi.
+  Provides the current windows, price to beat, order book depth, settled windows and Terry's Bitcoin calls. The other 11 markets each have a market signal on trial. MCP uses OAuth or an API key. Not financial advice. Not affiliated with Polymarket or Kalshi.
+  - **Best for:** asking Claude or ChatGPT about the open Bitcoin windows, or logging settled windows for research.
+  - **Pricing:** free key (60 requests a minute, 10,000 a day); Unlimited API $10 a month; MCP 300 free answers a month.
+  - **Phase:** live
+  - **Reviewed:** Jan 2027
+
 [↑ Back to top](#top)
 
 ---
