@@ -633,6 +633,11 @@ The exchanges themselves, listed where a documented public API exists.
   - **Pricing:** free API access; [taker fee](https://docs.predictasiax.com/fee-architecture) 0.08% to 0.20% of notional, highest near 50/50, with makers rebated 5% to 20% of it.
   - **Phase:** live · **Reviewed:** Dec 2026
 
+- **[Even Steven](https://evensteven.bet/llms.txt)**: Parimutuel point-spread betting settled in USDC on Base, with a free JSON feed of open markets and a gasless bet API.
+  - **Best for:** developers and agents betting point spreads with their own wallet
+  - **Pricing:** feed, quotes and betting API free; 2% fee on each stake; one optional snapshot endpoint at $0.01 per call
+  - **Phase:** live · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
